@@ -1,69 +1,230 @@
-# Cocoon Protocol
+# 🐛 Cocoon Protocol 🦋
 
-Hey there, we are Cocoon Protocol.
+**DAO tooling that turns community engagement into sustainable income.**
 
-We are a DAO tooling platform to generate sustainable income for DAOs, using their most valued asset: their communities. By connecting communities with value-aligned partners, they will be able harness the power of their active contributors to provide value to blockchain companies. Value is provided by active participation in sponsored events, bounties, job opportunities, scholarships, and more. In return, DAOs will be able to grow their treasury and provide their community members with DAO Basic Income (DBI). 100% of the treasure is staked or added to AMMs to produce interest. Interest is paid out to the community on a regular basis. Interest is paid out to the community members as a DAO Basic Income (DBI). Communities can decide if some percentage of the interest goes back to the treasury (allowing them to have a higher DBI in the future). As users engage on our platform, they earn $COCO tokens which gamifies this experience while also allowing us to reward the mosst activate contributors a higher portion of the DBI pool.
- 
+> Built at the [Activate x Wormhole Hackathon](https://twitter.com/activate_build) in Miami.
 
-# Technical Features
+Cocoon Protocol connects DAOs with value-aligned sponsors, enabling active community members to earn rewards through events, bounties, job opportunities, and scholarships — while the DAO treasury grows on autopilot via staking and liquidity pools.
 
--Transak
-We want to be inclusive to communities who are not yet onboard into crypto. For example, when we partner with local communities like Esquina de Abuela we want to provide an easy way to onramp from fiat current to cryptocurrency to start using our platform. 
+---
 
--Coinbase Wallet
-We are looking to onboard the new generation of crypto users to utilize as a first line of payments, Coinbase Wallet makes it very easy for a user to create their first cryptocurrent wallet and begin using it immediately on Cocoon Protocol.
+## How It Works
 
--CELO
-We created an ERC-20 solidity contract deployed on CELO for our $COCO tokens with a total supply of 100 trillion. These tokens will serve as rewards to activate contributors in each cocoon. In addition, tokens will act as points to earn certain NFT badges. The more tokens you earn, the more limited edition badges you get, which grows your share of the DAO basic income. The main benefit of using CELO is that it is carbon-neutral and has 5 second finality.
+1. **DAOs create a Cocoon** — a gated community space whitelisted by NFT or token ownership.
+2. **Sponsors create campaigns** — events, bounties, jobs, or scholarships targeting specific communities.
+3. **Members participate and earn $COCO tokens** — gamifying engagement and increasing their share of the income pool.
+4. **100% of treasury is staked or added to AMMs** — interest is distributed as DAO Basic Income (DBI) to members on a regular basis.
+5. **Communities set their own split** — choose how much DBI flows to members vs. back to treasury for compounding growth.
 
-$COCO Token: https://alfajores-blockscout.celo-testnet.org/token/0xB9D2a1EaD58Ae83A186aDdF61BE96f55F1632c99/token-transfers
-$COCO Mint Transaction: https://alfajores-blockscout.celo-testnet.org/tx/0xa910c278018757bfe2be05156127c4695b8b2bda13c8f8712538624723cae5e3/token-transfers
+Social-impact DAOs ([@_herdao](https://twitter.com/_herdao), [@wbw3](https://twitter.com/wbw3), [@minorityprogram](https://twitter.com/minorityprogram), [@BlackLeadersDAO](https://twitter.com/BlackLeadersDAO)) use Cocoon Protocol **free, forever**.
 
--Storj
-We are using Storj’s decentralized NFT storage with IPFS pinning to house our Cocoon proof of membership NFT badge images and metadata. This makes our NFTs more performant and secure. The main benefit of using Storj is that storing the asset is truly decentralized across thousands of nodes around the world rather than in centralized data centers like AWS or GCP.
+---
 
-NFT Image: https://demo.storj-ipfs.com/ipfs/QmbuyCS7AACDKepon9v76xqK48nFfvVLLwU39eM1miMYVg
+## $COCO Token
 
-NFT Metadata: https://demo.storj-ipfs.com/ipfs/QmcgjW87uThVxnfgBrvHBK5TpPgdYcN9skL1eozXUgAMSy
+An ERC-20 token deployed on the CELO network with a total supply of **100 trillion**.
 
--NEAR
-We are minting the NFTs we will be using for Active members and Web3 communities using Near Protocol, this will have governance features in the near future. With @NEARProtocol we are able to be more inclusive to Women in Web 3.0. We’ve build the first test cocoon for in our MVP for @blu3dao, which is on a mission to empower women to learn, earn and play in the web3 space. Cocoon Protocol fulfills all three of these mandates. Users are able to attend educational events, earn $COCO tokens which increase their DBI income share, apply and interview for jobs, find scholarships, go to social events, all while earning money just for being active in these areas. In addition, it allows women to find other web3 communities which are social impact focused. In the future we will build an interactive map that allows users to discover Cocoon campaigns happening all over the world. Social impact DAOs and communities like @blu3dao,  @_herdao, @wbw3, @minorityprogram, @BlackLeadersDAO, will be able to use the Cocoon Protocol platform for free, forever.
+- Rewards active contributors in each Cocoon
+- Acts as points toward limited-edition NFT badges
+- More tokens = larger share of the DBI pool
+- Built on CELO for carbon-neutral, 5-second finality transactions
 
-NFT Cocoon Membership Badge: https://testnet.paras.id/token/paras-token-v2.testnet::1405/1405:1
+| Resource | Link |
+|---|---|
+| $COCO Token | [Alfajores Blockscout](https://alfajores-blockscout.celo-testnet.org/token/0xB9D2a1EaD58Ae83A186aDdF61BE96f55F1632c99/token-transfers) |
+| Mint Transaction | [View on Blockscout](https://alfajores-blockscout.celo-testnet.org/tx/0xa910c278018757bfe2be05156127c4695b8b2bda13c8f8712538624723cae5e3/token-transfers) |
 
--Skynet
-Our dApp generates a static build using Next.js which is hosted to Skynet on the decentralized web. This allows our app to be accessible to anyone all around the world
+---
 
-When we deployed to Skynet, we experienced routing issues. We used NextJS, and there are documented issues with this framework. We were able to deploy our landing page, but unfortunately since the NextJS framework is not compatible, we could not deploy our whole site as intended. 
-Skynet Deployment: https://2003n0sf8l9g640iup2abntct6sm9knug0ho3cjla43umia4f0arbl8.siasky.net/
+## NFT Membership Badges
 
-# Cocoon Protocol Information
+Proof-of-membership NFTs are minted on NEAR Protocol and stored on Storj's decentralized IPFS-pinned storage — distributed across thousands of nodes worldwide rather than in centralized cloud providers like AWS or GCP.
 
-Mission Statement: https://medium.com/@cocoonprotocol/hey-there-we-are-cocoon-protocol-d1899902be6c
+| Resource | Link |
+|---|---|
+| NFT Badge (Paras Testnet) | [View on Paras](https://testnet.paras.id/token/paras-token-v2.testnet::1405/1405:1) |
+| NFT Image (Storj IPFS) | [QmbuyCS7...](https://demo.storj-ipfs.com/ipfs/QmbuyCS7AACDKepon9v76xqK48nFfvVLLwU39eM1miMYVg) |
+| NFT Metadata (Storj IPFS) | [QmcgjW87...](https://demo.storj-ipfs.com/ipfs/QmcgjW87uThVxnfgBrvHBK5TpPgdYcN9skL1eozXUgAMSy) |
 
-Problem Statement: https://medium.com/@cocoonprotocol/cocoon-what-9c1eddd72444
+---
 
-About Us: https://medium.com/@cocoonprotocol/we-are-a-dao-tooling-platform-to-generate-sustainable-income-for-daos-using-their-most-valued-53cc51930f7b
+## Tech Stack
 
-DeFi on our Platform (Staking and Liquidity Pools): https://medium.com/@cocoonprotocol/staking-on-our-platform-6d3841bdaaf7
+### Frontend
+- [Next.js](https://nextjs.org/) 12 — React 17, TypeScript
+- [Material UI](https://mui.com/) v5
+- Progressive Web App (PWA) via `next-pwa`
+- Apollo Client + GraphQL
+- Redux Toolkit for global state
 
-Twitter: https://twitter.com/CocoonProtocol
+### Smart Contracts
+- [Hardhat](https://hardhat.org/) with `hardhat-deploy`
+- Solidity ^0.8
+- TypeChain for type-safe contract interactions
+- Deployed to CELO Mainnet and Alfajores Testnet
 
-Telegram: https://t.me/+p4j2f6AH9n4zYmEx
+### Integrations
 
-Linktree: https://linktr.ee/cocoonprotocol
+| Integration | Purpose |
+|---|---|
+| **CELO** | ERC-20 $COCO token; carbon-neutral chain with 5s finality |
+| **NEAR Protocol** | NFT membership badge minting; governance (coming soon) |
+| **Storj + IPFS** | Decentralized NFT image & metadata storage |
+| **Transak** | Fiat-to-crypto on-ramp (USD → NEAR/CELO) for non-crypto users |
+| **Coinbase Wallet** | Recommended first wallet for new crypto users |
+| **WalletConnect** | Mobile wallet support |
+| **Skynet** | Decentralized static site hosting |
 
 
-## Developer Commands
-Prerequisites:
+---
 
-1. Node (v12), [NVM](https://github.com/nvm-sh/nvm)
-2. Yarn
-3. Git
+## Partner Communities (MVP Cocoons)
 
-```shell
-git clone https://github.com/celo-org/celo-progressive-dapp-starter
+| Community | Active Members | Focus |
+|---|---|---|
+| [Esquina De La Abuela](https://esquinadeabuela.com/) | 209 | Miami IRL community |
+| [BluntDAO](https://www.bluntdao.com/) | 140 | Cannabis culture |
+| [ArchiDAO](https://www.archidao.io/) | 322 | Metaverse & infrastructure |
+| [Developer DAO](https://www.developerdao.com/) | 9,486 | Web3 developers |
+
+---
+
+## Prerequisites
+
+- Node v12 ([NVM](https://github.com/nvm-sh/nvm) recommended — see `.nvmrc`)
+- Yarn
+- Git
+
+---
+
+## Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/cocoonprotocol/dapp
+cd dapp
 ```
 
-https://github.com/celo-org/celo-progressive-dapp-starter
+### 2. Install dependencies
 
+```bash
+yarn
+```
+
+### 3. Configure environment variables
+
+Copy the example env file in the hardhat package and add your private key:
+
+```bash
+cp packages/hardhat/.envexample packages/hardhat/.env
+```
+
+```
+PRIVATE_KEY=your_wallet_private_key
+```
+
+### 4. Start the frontend
+
+```bash
+yarn react-app:dev
+```
+
+The app will be available at `http://localhost:3000`.
+
+---
+
+## Smart Contract Commands
+
+```bash
+# Run contract tests
+yarn hardhat:test
+
+# Deploy contracts (defaults to Alfajores testnet)
+yarn hardhat:deploy
+
+# Watch for changes and redeploy automatically
+yarn hardhat:watch
+
+# Start a local devchain
+yarn hardhat:devchain
+
+# Generate TypeChain types after modifying contracts
+yarn contract-types
+```
+
+### Hardhat Tasks
+
+```bash
+# List all accounts
+yarn hardhat:accounts
+
+# Generate a new wallet
+cd packages/hardhat && npx hardhat create-account
+
+# Print address from PRIVATE_KEY in .env
+cd packages/hardhat && npx hardhat print-account
+```
+
+### Supported Networks
+
+| Network | Chain ID | RPC |
+|---|---|---|
+| Alfajores (testnet) | 44787 | `https://alfajores-forno.celo-testnet.org` |
+| CELO Mainnet | 42220 | `https://forno.celo.org` |
+| Localhost | — | `http://127.0.0.1:8545` |
+
+---
+
+## Build for Production
+
+```bash
+yarn build-ui
+```
+
+Generates TypeChain contract types, then produces a static Next.js build.
+
+---
+
+## Deployment
+
+A `netlify.toml` is included for [Netlify](https://www.netlify.com/) deployments.
+
+The project also explored [Skynet](https://siasky.net/) for fully decentralized hosting:
+
+> **Skynet:** `https://2003n0sf8l9g640iup2abntct6sm9knug0ho3cjla43umia4f0arbl8.siasky.net/`
+>
+> Note: Due to known Next.js routing incompatibilities with Skynet, only the landing page deployed successfully. Full routing support requires a Skynet-compatible framework.
+
+---
+
+## Awards
+
+| Award | Event |
+|---|---|
+| 🏆 Infrastructure Prize | [@activate_build](https://twitter.com/activate_build) |
+| 🥇 1st Place — [@CoinbaseWallet](https://twitter.com/CoinbaseWallet) Bounty | #ActivatexWormhole Hackathon, Miami |
+| 🏆 Universal Basic Income Prize | [@CeloOrg](https://twitter.com/CeloOrg) |
+
+---
+
+## Learn More
+
+| Resource | Link |
+|---|---|
+| Mission Statement | [Medium](https://medium.com/@cocoonprotocol/hey-there-we-are-cocoon-protocol-d1899902be6c) |
+| Problem Statement | [Medium](https://medium.com/@cocoonprotocol/cocoon-what-9c1eddd72444) |
+| About Us | [Medium](https://medium.com/@cocoonprotocol/we-are-a-dao-tooling-platform-to-generate-sustainable-income-for-daos-using-their-most-valued-53cc51930f7b) |
+| DeFi: Staking & Liquidity Pools | [Medium](https://medium.com/@cocoonprotocol/staking-on-our-platform-6d3841bdaaf7) |
+| Twitter | [@CocoonProtocol](https://twitter.com/CocoonProtocol) |
+| Telegram | [Join community](https://t.me/+p4j2f6AH9n4zYmEx) |
+| Linktree | [linktr.ee/cocoonprotocol](https://linktr.ee/cocoonprotocol) |
+| GitHub | [cocoonprotocol/dapp](https://github.com/cocoonprotocol/dapp) |
+
+---
+
+## License
+
+[MIT](LICENSE)
+
+> Built on [celo-progressive-dapp-starter](https://github.com/celo-org/celo-progressive-dapp-starter).
